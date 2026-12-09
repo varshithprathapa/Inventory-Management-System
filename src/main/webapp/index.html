@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Inventory Management System</title>
+
+  <style>
+    :root {
+      --bg: #f5f7fb;
+      --surface: #ffffff;
+      --muted: #6b7280;
+      --text: #0f1724;
+
+      /* UPDATED COLORS */
+      --primary: #007bff;
+      --primary-dark: #0069d9;
+
+      --card-shadow: 0 10px 30px rgba(15,23,42,0.06);
+      --radius: 12px;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: "Segoe UI", Tahoma, sans-serif;
+      background: var(--bg);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      background: linear-gradient(90deg, rgba(0,123,255,0.16), rgba(0,105,217,0.10));
+      padding: 18px;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.04);
+    }
+    header h1 {
+      text-align: center;
+      font-size: 22px;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .intro {
+      margin: 40px auto;
+      text-align: center;
+      padding: 24px;
+      max-width: 780px;
+    }
+    .intro h2 {
+      font-size: 26px;
+      font-weight: 800;
+    }
+    .intro p {
+      margin-top: 10px;
+      color: var(--muted);
+    }
+
+    .buttons {
+      margin-top: 20px;
+      display: flex;
+      justify-content: center;
+      gap: 16px;
+    }
+
+    .buttons .btn {
+      display: inline-block;
+      background: var(--primary);
+      color: #fff;
+      padding: 10px 20px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: background 0.2s, transform 0.2s;
+    }
+
+    .buttons .btn:hover {
+      background: var(--primary-dark);
+      transform: translateY(-3px);
+    }
+
+    footer {
+      margin-top: auto;
+      text-align: center;
+      padding: 16px;
+      background: rgba(0,123,255,0.08);
+      color: var(--muted);
+      box-shadow: 0 -6px 18px rgba(0,0,0,0.05);
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>Inventory Management System</h1>
+  </header>
+
+  <section class="intro">
+    <h2>Welcome to IMS</h2>
+    <p>Manage your products, purchases, and sales efficiently.</p>
+
+    <div class="buttons">
+      <a href="login.html" class="btn">Login</a>
+      <a href="signup.jsp" class="btn">Sign Up</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>Inventory Management System</p>
+  </footer>
+
+</body>
+</html>
